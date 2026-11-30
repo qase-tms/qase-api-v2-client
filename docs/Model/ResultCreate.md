@@ -1,4 +1,4 @@
-# # ResultCreate
+# ResultCreate
 
 ## Properties
 

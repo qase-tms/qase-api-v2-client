@@ -1,4 +1,4 @@
-# # CustomFieldListResponseAllOfResult
+# CustomFieldListResponseAllOfResult
 
 ## Properties
 

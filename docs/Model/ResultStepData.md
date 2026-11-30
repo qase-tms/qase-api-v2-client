@@ -1,4 +1,4 @@
-# # ResultStepData
+# ResultStepData
 
 ## Properties
 

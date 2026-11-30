@@ -1,4 +1,4 @@
-# # RelationSuite
+# RelationSuite
 
 ## Properties
 

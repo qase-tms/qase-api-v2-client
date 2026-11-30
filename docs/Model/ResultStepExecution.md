@@ -1,4 +1,4 @@
-# # ResultStepExecution
+# ResultStepExecution
 
 ## Properties
 
