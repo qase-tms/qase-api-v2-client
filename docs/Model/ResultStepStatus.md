@@ -1,4 +1,4 @@
-# # ResultStepStatus
+# ResultStepStatus
 
 ## Properties
 

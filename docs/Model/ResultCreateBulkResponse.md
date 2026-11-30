@@ -1,4 +1,4 @@
-# # ResultCreateBulkResponse
+# ResultCreateBulkResponse
 
 ## Properties
 

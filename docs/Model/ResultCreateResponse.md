@@ -1,4 +1,4 @@
-# # ResultCreateResponse
+# ResultCreateResponse
 
 ## Properties
 

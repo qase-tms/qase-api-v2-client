@@ -1,4 +1,4 @@
-# # ResultStepsType
+# ResultStepsType
 
 ## Properties
 

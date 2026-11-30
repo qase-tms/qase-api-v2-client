@@ -1,4 +1,4 @@
-# # ResultRelations
+# ResultRelations
 
 ## Properties
 

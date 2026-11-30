@@ -1,4 +1,4 @@
-# # ResultCreateFields
+# ResultCreateFields
 
 ## Properties
 

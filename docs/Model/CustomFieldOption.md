@@ -1,4 +1,4 @@
-# # CustomFieldOption
+# CustomFieldOption
 
 ## Properties
 
