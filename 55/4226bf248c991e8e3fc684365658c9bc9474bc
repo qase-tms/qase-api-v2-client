@@ -1,0 +1,119 @@
+composer.json
+  s_69e611107e341c::t_16af41bd9d2675 41
+composer.lock
+  s_69e611107e341c::t_afb63375b349f6 7
+docs/Model/BaseResponse.md
+  s_69e611107e341c::t_4592cca7f052ed 1
+docs/Model/CreateResultsRequestV2.md
+  s_69e611107e341c::t_5aca60ec92be36 1
+docs/Model/CustomField.md
+  s_69e611107e341c::t_b848b3802a96b5 1
+docs/Model/CustomFieldListResponse.md
+  s_69e611107e341c::t_d0bbc35452a24c 1
+docs/Model/CustomFieldListResponseAllOfResult.md
+  s_69e611107e341c::t_11c6d7413993f1 1
+docs/Model/CustomFieldOption.md
+  s_69e611107e341c::t_958c344d590bcb 1
+docs/Model/CustomFieldResponse.md
+  s_69e611107e341c::t_28a4d100157e13 1
+docs/Model/RelationSuite.md
+  s_69e611107e341c::t_7e5f1636e387e3 1
+docs/Model/RelationSuiteItem.md
+  s_69e611107e341c::t_f804146671d46d 1
+docs/Model/ResultCreate.md
+  s_69e611107e341c::t_eb8864cd012ace 1
+docs/Model/ResultCreateBulkResponse.md
+  s_69e611107e341c::t_a57595eb50bbaa 1
+docs/Model/ResultCreateFields.md
+  s_69e611107e341c::t_cf262cd24098a8 1
+docs/Model/ResultCreateResponse.md
+  s_69e611107e341c::t_6781f11befb0ea 1
+docs/Model/ResultCreateResponseAllOfResult.md
+  s_69e611107e341c::t_0a6be0ed7ab7e8 1
+docs/Model/ResultExecution.md
+  s_69e611107e341c::t_8d755dfd623d37 1
+docs/Model/ResultRelations.md
+  s_69e611107e341c::t_fbbdf4f3ee4b35 1
+docs/Model/ResultStep.md
+  s_69e611107e341c::t_4bdbcce8f0fe45 1
+docs/Model/ResultStepData.md
+  s_69e611107e341c::t_98b2f0c01b0996 1
+docs/Model/ResultStepExecution.md
+  s_69e611107e341c::t_d2a356878bea40 1
+docs/Model/ResultStepStatus.md
+  s_69e611107e341c::t_5f2caa691133e9 1
+docs/Model/ResultStepsType.md
+  s_69e611107e341c::t_05f33a03fc6757 1
+src/Api/CustomFieldsApi.php
+  s_69e611107e341c::t_69e952c5feff6b 20,37,171,175-176,178,293-301,349,380-384,463,467-468,470,591-599,718-722,783-797
+src/Api/ResultsApi.php
+  s_69e611107e341c::t_9f2a3d0248ac63 20,37,175,179-180,182,301-309,373,381,398-402,423-427,504,508-509,511,630-638,702,710,727-731,752-756,817-831
+src/ApiException.php
+  s_69e611107e341c::t_ef6277dc9b0217 20
+src/FormDataProcessor.php
+  s_69e611107e341c::t_5accb6bc38cca0 20
+src/HeaderSelector.php
+  s_69e611107e341c::t_ad115f54534770 20
+src/Model/BaseResponse.php
+  s_69e611107e341c::t_d1e6e02312d178 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/CreateResultsRequestV2.php
+  s_69e611107e341c::t_f56edf5325ca04 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/CustomField.php
+  s_69e611107e341c::t_93b6adeb93724d 21,49-52,56-59,78-83,102-105,124-127,343-350
+src/Model/CustomFieldListResponse.php
+  s_69e611107e341c::t_8d165d950c8222 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/CustomFieldListResponseAllOfResult.php
+  s_69e611107e341c::t_232858622f36d2 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/CustomFieldOption.php
+  s_69e611107e341c::t_1ff6ae2ac84945 21,49-52,56-59,74-79,94-97,112-115,315-322
+src/Model/CustomFieldResponse.php
+  s_69e611107e341c::t_9fb0cd7c08240b 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ModelInterface.php
+  s_69e611107e341c::t_366215dd7ef406 21
+src/Model/RelationSuite.php
+  s_69e611107e341c::t_c2dd342edd03da 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/RelationSuiteItem.php
+  s_69e611107e341c::t_39e482d94970a8 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ResultCreate.php
+  s_69e611107e341c::t_cd769745335209 21,49-52,56-59,79-84,104-107,127-130,350-357
+src/Model/ResultCreateBulkResponse.php
+  s_69e611107e341c::t_d3c08db80f9ae4 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/ResultCreateFields.php
+  s_69e611107e341c::t_08b4f62811504b 21,49-52,56-59,77-82,100-103,121-124,336-343
+src/Model/ResultCreateResponse.php
+  s_69e611107e341c::t_a08942ca8b5e39 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ResultCreateResponseAllOfResult.php
+  s_69e611107e341c::t_d601db3b4310bf 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ResultExecution.php
+  s_69e611107e341c::t_a3aaabc6926cd7 21,49-52,56-59,71-76,88-91,103-106,294-301
+src/Model/ResultRelations.php
+  s_69e611107e341c::t_bb277f313f6231 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/ResultStep.php
+  s_69e611107e341c::t_497bc0ee01430b 21,49-52,56-59,67-72,80-83,91-94,266-273
+src/Model/ResultStepData.php
+  s_69e611107e341c::t_b1f391c09afa42 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/ResultStepExecution.php
+  s_69e611107e341c::t_3f5343e45ae08f 21,49-52,56-59,70-75,86-89,100-103,287-294
+src/Model/ResultStepStatus.php
+  s_69e611107e341c::t_91108d2bc0f287 21
+src/Model/ResultStepsType.php
+  s_69e611107e341c::t_c3502f263ec2bf 21
+src/ObjectSerializer.php
+  s_69e611107e341c::t_fc256aedc88ecc 21,107,111,143-145,173,178,184-186,195,200,204,232-235,244-245,255-257,260,505,544-557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "554226bf248c991e8e3fc684365658c9bc9474bc",
+  "prompts": {},
+  "sessions": {
+    "s_69e611107e341c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "684901a6-9097-4079-8bdc-034987089df7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Dmitrii Gridnev <dgridnev@qase.io>"
+    }
+  }
+}
